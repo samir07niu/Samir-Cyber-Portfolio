@@ -12,15 +12,64 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: `Hi, I am Samir, a BCA student at Noida International University. I have a strong passion for Cyber Security, Ethical Hacking, and OSINT (Cyber07). I actively build real-world tools like NetWatch OSINT Suite, Panther OS Shafiyabad Sharif Smart Village Portal, and Project Ghost-Calc. My focus is on automation, digital forensics, and vulnerability analysis to solve real-world cyber problems.`
+        description: `Hi, I am Samir Raja, a Bachelor of Computer Applications (BCA) student at Noida International University. Driven by a deep passion for Cybersecurity, Ethical Hacking, and Open Source Intelligence (OSINT), I actively specialize in advanced digital forensics, network analysis, and automation. I develop tactical security utilities and real-world intelligence tools—including the NetWatch OSINT Suite, smart village portals, and stealth architectures. Working closely with industry mentors and law enforcement operations, my core focus remains on engineering resilient systems to solve complex cyber threats and accelerate digital evidence recovery.`
     },
     experiences: [
         {
+            position: "Cybersecurity / Cyber Crime Analyst and Operation",
+            company: "X Cyber Squad Cybersecurity Nagpur",
+            period: "Jul 2026 - Present",
+            location: "Nagpur, Maharashtra, India (Remote)",
+            description: "Promoted to a Full-Time role to handle real-world cybersecurity operations and crime analysis.",
+            responsibilities: [
+                "Handle real-world cybersecurity operations",
+                "Perform digital forensics and crime analysis"
+            ],
+            technologies: ["Digital Forensics", "Crime Analysis", "Cyber Security"]
+        },
+        {
+            position: "Web Developer & Technical Coordinator",
+            company: "my_careercounselor",
+            period: "Jun 2026 - Present",
+            location: "Tappal, Uttar Pradesh, India (Hybrid)",
+            description: "Managing the digital presence and technical operations for CareerCounselor.",
+            responsibilities: [
+                "Manage digital presence and platforms",
+                "Handle technical operations and support"
+            ],
+            technologies: ["Web Development", "Technical Support"]
+        },
+        {
+            position: "Cybersecurity Intern",
+            company: "UTTAR PRADESH POLICE",
+            period: "Jun 2026 - Jul 2026",
+            location: "Amroha, Uttar Pradesh, India (On-site)",
+            description: "Selected through a competitive screening process for the prestigious Amroha police cyber cell.",
+            responsibilities: [
+                "Assisted in Digital Forensics analysis",
+                "Conducted OSINT investigations for real-world scenarios"
+            ],
+            technologies: ["Digital Forensics", "OSINT", "Cyber Security"]
+        },
+        {
+            position: "Cyber Security Intern (CEH / VAPT / Red Teaming)",
+            company: "X Cyber Squad Cybersecurity Nagpur",
+            period: "Apr 2026 - Jul 2026",
+            location: "Nagpur, Maharashtra, India (Remote)",
+            description: "Worked directly under the mentorship of the core founders to execute offensive security operations.",
+            responsibilities: [
+                "Executed offensive security operations",
+                "Performed Vulnerability Assessment and Penetration Testing (VAPT)",
+                "Engaged in Red Teaming exercises"
+            ],
+            technologies: ["Ethical Hacking", "Red Teaming", "VAPT"]
+        },
+        {
             position: "Cybersecurity & IT Tech Sales Intern",
             company: "CYBETHIX",
-            period: "Mar 2026 - Present",
-            location: "Gurugram, India (Remote)",
-            description: "Worked on Cyber Threat Awareness, OSINT investigations, and assisted in VAPT projects under industry experts. Mentored in live projects focusing on advanced cyber security concepts.",
+            period: "Mar 2026 - Apr 2026",
+            location: "Gurugram, Haryana, India (Hybrid)",
+            description: "Worked on Cyber Threat Awareness, OSINT investigations, and assisted in VAPT projects under industry experts.",
             responsibilities: [
                 "Performed OSINT-based investigations and data analysis",
                 "Assisted in Vulnerability Assessment and Penetration Testing (VAPT)",
