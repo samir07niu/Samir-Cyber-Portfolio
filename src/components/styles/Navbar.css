@@ -1,168 +1,251 @@
-/* Minimalist & Stealth Navbar Styling */
-.header-slim {
+.exec-nav {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  padding: 20px 0;
-  z-index: 1000;
-  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  backdrop-filter: blur(10px);
+  right: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  background: rgba(6, 6, 8, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  transition:
+    background-color 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out);
 }
 
-.nav-container-slim {
-  max-width: 95%; 
-  margin: 0 auto;
+.exec-nav--scrolled {
+  background: rgba(6, 6, 8, 0.94);
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+.exec-nav__inner {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 20px;
+}
+
+.exec-nav__brand {
+  display: inline-flex;
   align-items: center;
-  padding: 0 40px;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
 }
 
-.nav-logo-slim {
-  font-size: 14px;
-  font-weight: 900;
-  letter-spacing: 3px;
-  text-decoration: none;
-  color: #fff;
+.exec-nav__mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--crimson-dim);
+  border: 1px solid var(--crimson-border);
+  color: var(--crimson-bright);
+  font-size: 1rem;
 }
 
-.nav-logo-slim .dot {
-  color: #00f2ff; /* Cyan dot for tech vibe */
+.exec-nav__name .dot {
+  color: var(--crimson-bright);
 }
 
-.nav-links-slim {
+.exec-nav__links {
   display: flex;
-  gap: 50px;
-  list-style: none;
+  align-items: center;
+  gap: 4px;
+}
+
+.exec-nav__link {
+  position: relative;
+  padding: 8px 11px;
+  border-radius: 7px;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #a1a1aa;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.exec-nav__link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.exec-nav__link--active {
+  color: #ffffff;
+}
+
+.exec-nav__link--active::after {
+  content: "";
   position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
+  left: 11px;
+  right: 11px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--crimson-bright);
 }
 
-.nav-links-slim a {
-  text-decoration: none;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  color: rgba(255, 255, 255, 0.5);
-  transition: color 0.3s ease;
-}
-
-.nav-links-slim a:hover {
-  color: #fff;
-}
-
-/* Container for right side buttons (Panther + WhatsApp) */
-.nav-actions-right {
-  display: flex;
+.nav-search-btn {
+  display: inline-flex;
   align-items: center;
-  gap: 15px;
+  gap: 7px;
+  padding: 8px 11px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #d4d4d8;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
 }
 
-/* PANTHER.OS Direct Button */
-.nav-system-btn {
-  background: transparent;
-  color: #00f2ff;
-  border: 1px solid rgba(0, 242, 255, 0.3);
-  padding: 8px 15px;
+.nav-search-btn:hover {
+  border-color: var(--crimson-bright);
+  color: #ffffff;
+}
+
+.nav-search-btn kbd {
+  padding: 2px 5px;
   border-radius: 4px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 2px;
-  text-decoration: none;
+  background: rgba(255, 255, 255, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: #a1a1aa;
+}
+
+.exec-nav__actions {
   display: flex;
   align-items: center;
+  gap: 10px;
+}
+
+.nav-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.nav-action:hover {
+  transform: translateY(-1px);
+}
+
+.nav-action--ghost {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.nav-action--ghost:hover {
+  border-color: var(--crimson-bright);
+  color: var(--crimson-bright);
+}
+
+.nav-action--crimson {
+  background: var(--crimson);
+  border: 1px solid var(--crimson);
+  color: #ffffff;
+}
+
+.nav-action--crimson:hover {
+  background: var(--crimson-bright);
+}
+
+.exec-nav__toggle {
+  display: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.exec-nav__mobile {
+  position: absolute;
+  top: var(--nav-height);
+  left: 0;
+  right: 0;
+  background: #09090b;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 18px 0 24px;
+}
+
+.exec-nav__mobile-inner {
+  display: flex;
+  flex-direction: column;
   gap: 8px;
-  transition: all 0.3s ease;
 }
 
-.nav-system-btn:hover {
-  background: rgba(0, 242, 255, 0.1);
-  border-color: #00f2ff;
-  box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
-}
-
-.sys-dot {
-  width: 6px;
-  height: 6px;
-  background-color: #00ff41; /* Matrix green indicator */
-  border-radius: 50%;
-  box-shadow: 0 0 8px #00ff41;
-  animation: blink 2s infinite;
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
-}
-
-/* WhatsApp Button Styling */
-.nav-whatsapp-btn {
-  font-size: 10px;
+.exec-nav__mobile-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(220, 38, 38, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #ffffff;
+  font-size: 0.88rem;
   font-weight: 600;
-  letter-spacing: 2px;
-  text-decoration: none;
-  padding: 8px 15px;
-  border-radius: 4px;
-  transition: all 0.3s ease;
-  color: #25D366; /* WhatsApp Green */
-  border: 1px solid rgba(37, 211, 102, 0.3);
-  background: transparent;
+  cursor: pointer;
+  text-align: left;
 }
 
-.nav-whatsapp-btn:hover {
-  background: rgba(37, 211, 102, 0.1);
-  border-color: #25D366;
-  box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+.exec-nav__mobile-link {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 0.94rem;
+  font-weight: 500;
 }
 
-/* Old Background Fade/Circles (Keep them for the vibe) */
-.nav-fade {
-  position: absolute;
-  top: 0;
-  width: 100vw;
-  height: 20vh;
-  z-index: 99;
-  background: linear-gradient(
-    180deg,
-    rgba(12, 12, 12, 1) 0%,
-    rgba(12, 12, 12, 0) 100%
-  );
-  pointer-events: none;
+.exec-nav__mobile-link--active {
+  border-color: var(--crimson-bright);
+  color: var(--crimson-bright);
 }
 
-.landing-circle1, .landing-circle2 {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(100px);
-  z-index: -1;
-  pointer-events: none;
+.exec-nav__mobile-ctas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 8px;
 }
 
-.landing-circle1 {
-  width: 400px;
-  height: 400px;
-  background: rgba(0, 242, 255, 0.15); /* Cyan glow */
-  top: -200px;
-  left: -100px;
+.exec-nav__mobile-ctas .nav-action {
+  justify-content: center;
+  padding: 11px 14px;
 }
 
-.landing-circle2 {
-  width: 300px;
-  height: 300px;
-  background: rgba(37, 211, 102, 0.1); /* Green glow matching WhatsApp */
-  top: -150px;
-  right: -50px;
-}
-
-/* Mobile Responsive */
-@media (max-width: 1024px) {
-  /* Mobile par dono buttons aur beech ke links hide ho jayenge, sirf logo center me rahega */
-  .nav-actions-right, .nav-links-slim { 
-    display: none; 
+@media (max-width: 1060px) {
+  .exec-nav__links {
+    display: none;
   }
-  .nav-container-slim { 
-    justify-content: center; 
+
+  .exec-nav__actions .nav-action,
+  .exec-nav__actions .nav-search-btn {
+    display: none;
+  }
+
+  .exec-nav__toggle {
+    display: grid;
   }
 }

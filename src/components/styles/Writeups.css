@@ -1,0 +1,220 @@
+.writeups-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.writeup-card-dark {
+  padding: 26px;
+  border-radius: var(--radius-md);
+  background: var(--dark-surface);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.writeup-card-dark:hover {
+  border-color: var(--crimson-bright);
+  transform: translateY(-2px);
+}
+
+.writeup-card__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.writeup-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-light-muted);
+}
+
+.writeup-card-dark h3 {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.writeup-card-dark p {
+  margin: 0;
+  color: var(--ink-light-muted);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.writeup-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.writeup-read-btn-dark {
+  margin-top: auto;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.writeup-read-btn-dark:hover {
+  border-color: var(--crimson);
+  background: var(--crimson);
+  color: #ffffff;
+}
+
+/* Modal */
+.writeup-modal-dark {
+  width: min(100%, 760px);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.writeup-modal__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.writeup-modal__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.writeup-modal-dark h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  line-height: 1.3;
+  color: #ffffff;
+}
+
+.writeup-modal__summary {
+  margin: 0;
+  color: var(--ink-light-muted);
+  line-height: 1.68;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.writeup-diagram-box,
+.writeup-code-box {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #060608;
+}
+
+.writeup-box-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #e4e4e7;
+}
+
+.writeup-box-bar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.writeup-box-bar svg {
+  color: var(--crimson-bright);
+}
+
+.writeup-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.writeup-copy-btn:hover {
+  border-color: var(--crimson-bright);
+  color: var(--crimson-bright);
+}
+
+.writeup-diagram-pre,
+.writeup-code-pre {
+  margin: 0;
+  padding: 14px 16px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.6;
+}
+
+.writeup-diagram-pre {
+  color: #fca5a5;
+}
+
+.writeup-code-pre {
+  color: #e4e4e7;
+}
+
+.writeup-modal__sections {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.writeup-modal__section h4 {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-size: 1.04rem;
+  color: var(--crimson-bright);
+}
+
+.writeup-modal__section ul {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #e4e4e7;
+  font-size: 0.94rem;
+  line-height: 1.62;
+}
+
+@media (max-width: 1024px) {
+  .writeups-grid {
+    grid-template-columns: 1fr;
+  }
+}

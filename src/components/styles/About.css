@@ -1,222 +1,126 @@
-.about-section {
-  display: flex;
-  align-items: center;
-  justify-content: left;
-  place-items: center;
-  position: relative;
-  opacity: 1;
-  height: auto;
-  width: var(--cWidth);
-  margin: auto;
+.about-editorial-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 56px;
+  align-items: start;
 }
 
-.about-me {
-  padding: 50px 0px;
-  padding-bottom: 0;
-  width: 500px;
-  max-width: calc(100% - 15px);
-}
-
-.about-me h3 {
-  font-size: 25px;
-  text-transform: uppercase;
-  letter-spacing: 7px;
-  font-weight: 400;
-  color: var(--accentColor);
-  margin-bottom: 15px; /* Title ke neeche ka gap thoda kam kiya */
-}
-
-.text-container {
+.about-left {
   display: flex;
   flex-direction: column;
+  gap: 20px;
 }
 
-.about-me p.cyber-text {
-  font-size: 18px; /* 🔥 Font thoda normal kiya */
-  font-weight: 500;
-  line-height: 1.5; /* 🔥 Lines ke beech ka space balance kiya */
-  letter-spacing: 0.8px;
-  margin-bottom: 14px; /* 🔥 Har paragraph ke baad sirf itna sa hi space aayega */
-  color: #eaeaea; 
-}
-
-@media only screen and (min-width: 600px) {
-  .about-section {
-    justify-content: center;
-  }
-}
-
-@media only screen and (min-width: 768px) {
-  .about-me {
-    width: 500px;
-    max-width: calc(100% - 70px);
-    transform: translateY(0%);
-  }
-  .about-section {
-    opacity: 1;
-  }
-}
-
-@media only screen and (min-width: 1025px) {
-  .about-section {
-    width: var(--cWidth);
-    justify-content: right;
-    max-width: 1920px;
-    height: var(--vh);
-    padding: 0px;
-    opacity: 1;
-  }
-  .about-me {
-    padding: 0px;
-    width: 50%;
-  }
-  .about-me p.cyber-text {
-    font-size: 1.3vw; /* 🔥 Desktop par font ko screen gherne se rokne ke liye */
-    line-height: 2vw;
-  }
-}
-
-@media only screen and (min-width: 1950px) {
-  .about-me p.cyber-text {
-    font-size: 1.8rem;
-    line-height: 2.3rem;
-  }
-}
-
-/* --- NAYE PROFILE CARD KI CSS --- */
-.profile-card-container {
+.about-copy {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  margin-top: 50px; /* Text ke thoda niche aayega */
-  position: relative;
-  z-index: 10;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.profile-card {
+.about-copy p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.78;
+  color: #3f3f46;
+}
+
+.about-facts-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+  padding-top: 22px;
+  border-top: 1px solid var(--light-border);
+}
+
+.about-fact {
   display: flex;
-  background: rgba(10, 10, 10, 0.7);
-  border: 1px solid rgba(0, 242, 255, 0.2);
-  border-radius: 6px;
-  width: 800px;
-  max-width: 100%;
-  padding: 25px;
-  backdrop-filter: blur(10px);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 242, 255, 0.1);
-  transition: all 0.4s ease;
+  align-items: flex-start;
+  gap: 10px;
 }
 
-.profile-card:hover {
-  border-color: rgba(0, 242, 255, 0.5);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8), 0 0 25px rgba(0, 242, 255, 0.2);
-  transform: translateY(-5px);
-}
-
-.profile-photo-wrapper {
-  width: 180px;
-  height: 180px;
-  position: relative;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 4px;
-  overflow: hidden;
-  margin-right: 30px;
+.about-fact svg {
+  color: var(--crimson);
+  margin-top: 3px;
   flex-shrink: 0;
 }
 
-.profile-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: grayscale(100%) contrast(1.2); /* Hacker style B&W look */
-  transition: all 0.5s ease;
+.about-fact span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #71717a;
 }
 
-.profile-card:hover .profile-photo {
-  filter: grayscale(0%) contrast(1); /* Hover karne par normal color aayega */
+.about-fact strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-dark);
 }
 
-.photo-scanline {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(rgba(0, 242, 255, 0) 50%, rgba(0, 242, 255, 0.1) 50%);
-  background-size: 100% 4px;
-  pointer-events: none;
+.about-fact a {
+  color: var(--crimson);
+  text-decoration: underline;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
 }
 
-.profile-details {
-  flex: 1;
+/* Open Editorial Domain Rows (no heavy boxes) */
+.about-domains-list {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  border-top: 2px solid var(--ink-dark);
 }
 
-.status-header {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 15px;
-  border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
-  padding-bottom: 10px;
+.domain-row {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--light-border);
+  transition: padding-left 0.22s var(--ease-out);
 }
 
-.dot.online {
-  width: 8px;
-  height: 8px;
-  background-color: #00ff41; /* Matrix green */
-  border-radius: 50%;
-  box-shadow: 0 0 8px #00ff41;
-  animation: blink 2s infinite;
+.domain-row:hover {
+  padding-left: 8px;
 }
 
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
-}
-
-.status-text {
-  color: #fff;
+.domain-row__num {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
   font-weight: 700;
+  color: var(--crimson);
+  padding-top: 3px;
 }
 
-.terminal-body {
-  font-family: 'Courier New', Courier, monospace;
-  font-size: 13px;
-  line-height: 2;
-  color: rgba(255, 255, 255, 0.7);
+.domain-row__body h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 700;
+  color: var(--ink-dark);
 }
 
-.terminal-body p {
-  margin: 0; /* Faltu gap hatane ke liye */
+.domain-row__body p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: var(--ink-dark-muted);
 }
 
-.label {
-  color: #00f2ff;
-  font-weight: bold;
-}
-
-.alias-tag {
-  color: #00ff41 !important;
-  font-weight: bold;
-  margin-top: 15px !important;
-  font-size: 14px;
-}
-
-/* Mobile ke liye */
-@media (max-width: 768px) {
-  .profile-card {
-    flex-direction: column;
-    align-items: center;
-    text-align: left;
-    padding: 20px;
+@media (max-width: 960px) {
+  .about-editorial-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
-  .profile-photo-wrapper {
-    margin-right: 0;
-    margin-bottom: 20px;
+}
+
+@media (max-width: 640px) {
+  .about-facts-strip {
+    grid-template-columns: 1fr;
   }
 }

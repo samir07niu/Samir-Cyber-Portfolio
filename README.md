@@ -1,103 +1,35 @@
-<div align="center">
+# Samir Raja — Cyber Security & Digital Forensics Portfolio
 
-```
- ██████╗██╗   ██╗██████╗ ███████╗██████╗      ██████╗ ███████╗
-██╔════╝╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗    ██╔═████╗╚════██║
-██║      ╚████╔╝ ██████╔╝█████╗  ██████╔╝    ██║██╔██║    ██╔╝
-██║       ╚██╔╝  ██╔══██╗██╔══╝  ██╔══██╗    ████╔╝██║   ██╔╝
-╚██████╗   ██║   ██████╔╝███████╗██║  ██║    ╚██████╔╝   ██║
- ╚═════╝   ╚═╝   ╚═════╝ ╚══════╝╚═╝  ╚═╝     ╚═════╝    ╚═╝
+Official portfolio of **Samir Raja** (`cyber07`) — BCA (Cyber Security) student at Noida International University, Cyber Security / Cyber Crime Analyst, Published VoIP/WebRTC Network Forensics Researcher, and former Uttar Pradesh Police (APCSIP-2026) Cybersecurity Intern.
 
-              P O R T F O L I O . E X E
-```
+## Highlights
 
-### `> not a template. a 3D operating picture of who I am.`
+- **Executive Light & Dark Contrast Design** with Crimson Red accents, responsive layout, and zero blocking loaders.
+- **Defense & Law Enforcement Field Gallery** showcasing documented engagements (Defence Cyber Agency, Indian Army, Uttar Pradesh Police, UPSIFS TechSangam 2026, FutureCrime Summit 2026) alongside OPSEC-compliant redacted acknowledgments.
+- **Value-Ranked Credentials (`17` Verified Documents)** with inline PDF/image preview modal and online verification links (`OPSWAT Academy`, `Red Team Leaders`, `Credly`).
+- **Flagship Tooling & Publications:** `NetWatch OSINT Suite`, `O.D.I.N.`, `KAVACH X`, `Net-Admin v1.2 (Patent Pending)`, and Medium VoIP/WebRTC research.
+- **Standards & Resume:** Integrated downloadable Resume PDF (`/Samir-Raja-Resume.pdf`) and RFC 9116 `/.well-known/security.txt`.
 
-The personal portfolio of **Samir Raja (CYBER07)** - Cyber Crime Investigator & Offensive Security Researcher.
-A 3D, animation-heavy single-page site: a real-time character scene, GSAP-driven timelines,
-and the work, career and weapons of a security operator - rendered in the browser.
+## Tech Stack
 
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-R3F-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-3-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+- React 18 + TypeScript
+- Vite 5
+- `react-icons` + CSS custom properties
 
-![Portfolio Preview](https://github.com/user-attachments/assets/3c4557e7-6392-4928-b8a9-7b2476ef4edd)
-
-</div>
-
----
-
-## `$ whoami`
-
-```console
-$ ./portfolio --identify
-> Samir Raja - BCA Cyber Security, Noida International University.
-> I build OSINT and digital-forensics tools, and I train with the people
-> who hunt cyber criminals for a living. This site is the interactive
-> version of that story - scroll it, don't just read it.
-```
-
----
-
-## `$ ls ./sections`
-
-| Section | What's inside |
-|---|---|
-| **Landing** | A full 3D character scene (React Three Fiber + Three.js) - GSAP timelines drive the camera and the character as you arrive. |
-| **About** | The short version of the operator: security student, tool builder, LEA collaborator. |
-| **What I Do** | Two arsenals - Cyber Security (Kali Linux, Nmap, Burp Suite, Wireshark) and Automation & Dev (Python, Flask, FastAPI). |
-| **Tech Stack** | The stack, shown visually - not a boring logo wall. |
-| **Career** | Timeline: X Cyber Squad - CareerCounselor - UP Police, Amroha Cyber Cell (internship) - Cybethix. |
-| **Work** | Featured builds: NetWatch OSINT Suite, Shafiyabad Portal (Panther.OS), Project Ghost-Calc, Net-Admin v1.2, Payload-Recon. |
-| **Contact** | GitHub, email, LinkedIn, X, Instagram - one click each. |
-
-Wrapped in a custom cursor, a loading screen, Lenis smooth scrolling and Vercel Analytics - because a security portfolio should *feel* like entering a system, not opening a document.
-
----
-
-## `$ cat stack.json`
-
-```json
-{
-  "ui":        "React 18 + TypeScript",
-  "build":     "Vite 5  (tsc -b && vite build)",
-  "3d":        "Three.js via React Three Fiber + drei + postprocessing, cannon & rapier physics",
-  "animation": "GSAP 3 - timelines drive the 3D scene and the scroll effects",
-  "ux":        "Lenis smooth scroll · react-fast-marquee · react-icons",
-  "lint":      "ESLint 9 with TypeScript support"
-}
-```
-
-Every entry above is read from this repo's own `package.json` - no decoration, no borrowed stack.
-
----
-
-## `$ ./run_it_locally.sh`
+## Local Development
 
 ```bash
 npm install
-npm run dev       # dev server (host exposed)
-npm run build     # type-check + production build
-npm run preview   # preview the production build
-npm run lint      # eslint
+npm run dev
 ```
 
-> **One honest note on GSAP:** a few animations lean on GSAP Club plugins in trial form. Trial plugins cannot be self-hosted - for a full production deployment, plug in your own GSAP Club membership and follow the [official installation docs](https://gsap.com/docs/v3/Installation/). Everything else in this repo runs exactly as-is.
+## Production Build & Lint
 
----
+```bash
+npm run lint
+npm run build
+```
 
-## `$ ./author --verify`
+## License
 
-**Samir Raja (CYBER07)** - Cyber Crime Investigator & Offensive Security Researcher
-Founder, CyberHiveX Technologies - building India's autonomous AI defense ecosystem.
-More systems: [Cyber-Sentry-Hub](https://github.com/samir07niu/Cyber-Sentry-Hub) - [CCC Training Manual](https://github.com/samir07niu/ccc-training-manual) - [CCC Study Notes](https://github.com/samir07niu/ccc-study-notes)
-
-Licensed under the [MIT License](LICENSE).
-
-<div align="center">
-
-`> you scrolled this far. the terminal likes you.`
-
-</div>
+Available under the [MIT License](LICENSE).

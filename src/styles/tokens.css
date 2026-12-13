@@ -1,0 +1,39 @@
+:root {
+  /* Dark Surfaces */
+  --dark-bg: #060608;
+  --dark-surface: #0e0e13;
+  --dark-elevated: #16161d;
+  --dark-border: rgba(255, 255, 255, 0.1);
+
+  /* Light Surfaces */
+  --light-bg: #ffffff;
+  --light-muted-bg: #f4f4f6;
+  --light-surface: #ffffff;
+  --light-border: #e4e4e7;
+
+  /* Crimson Authority Accent */
+  --crimson: #dc2626;
+  --crimson-bright: #ef4444;
+  --crimson-dim: rgba(220, 38, 38, 0.1);
+  --crimson-border: rgba(239, 68, 68, 0.35);
+
+  /* Text Tokens */
+  --ink-dark: #09090b;
+  --ink-dark-muted: #52525b;
+  --ink-light: #fafafa;
+  --ink-light-muted: #a1a1aa;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout */
+  --container-max: 1200px;
+  --nav-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

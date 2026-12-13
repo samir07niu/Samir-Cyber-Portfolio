@@ -1,56 +1,76 @@
-import "./styles/About.css";
+import { FiBookOpen, FiDownload, FiMapPin, FiShield } from "react-icons/fi";
 import { config } from "../config";
+import "./styles/About.css";
 
 const About = () => {
-  return (
-    <div className="about-section" id="about">
-      <div className="about-me">
-        <h3 className="title">{config.about.title}</h3>
-        
-        <div className="text-container">
-          {config.about.description
-            .split("\n")
-            .filter((line) => line.trim() !== "") /* 🔥 YE FALTU KHALI SPACE KO HATA DEGA */
-            .map((line, index) => (
-              <p key={index} className="cyber-text">
-                {line}
-              </p>
-            ))}
-        </div>
+  const paragraphs = config.about.description
+    .split("\n")
+    .map((line) => line.trim())
+    .filter(Boolean);
 
-        {/* ========================================================
-            YAHAN SE NAYA PHOTO BOX SHURU HAI
-            ======================================================== */}
-        <div className="profile-card-container">
-          <div className="profile-card">
-            {/* Left Side: Photo */}
-            <div className="profile-photo-wrapper">
-              {/* Apni photo public/images/samir.webp ke naam se save karna */}
-              <img src="/images/samir.webp" alt="Samir Raja" className="profile-photo" />
-              <div className="photo-scanline"></div>
+  return (
+    <section className="section section--light about-section" id="about">
+      <div className="container">
+        <div className="about-editorial-grid">
+          <div className="about-left">
+            <span className="section-kicker">01 // About &amp; Education</span>
+            <h2 className="section-title">
+              Law Enforcement Forensics &amp; <span>Security Engineering</span>
+            </h2>
+
+            <div className="about-copy">
+              {paragraphs.map((text, idx) => (
+                <p key={idx}>{text}</p>
+              ))}
             </div>
 
-            {/* Right Side: Terminal Details */}
-            <div className="profile-details">
-              <div className="status-header">
-                <span className="dot online"></span>
-                <span className="status-text">STATUS: ACTIVE // SAMIR RAJA</span>
+            <div className="about-facts-strip">
+              <div className="about-fact">
+                <FiBookOpen />
+                <div>
+                  <span>Education</span>
+                  <strong>{config.developer.education}</strong>
+                </div>
               </div>
-              
-              <div className="terminal-body">
-                <p><span className="label">ROLE:</span> Cyber Security Researcher</p>
-                <p><span className="label">SPECIALTY:</span> Ethical Hacking | OSINT | Red Teaming</p>
-                <p><span className="label">CURRENT:</span> Cyber Sec Intern | X Cyber Squad Nagpur</p>
-                <p><span className="label">STATION:</span> Galaxy Book 4 // Kali Linux Environment</p>
-                <p className="alias-tag">_alias: CYBER07</p>
+              <div className="about-fact">
+                <FiShield />
+                <div>
+                  <span>Coursework</span>
+                  <strong>{config.developer.coursework}</strong>
+                </div>
+              </div>
+              <div className="about-fact">
+                <FiMapPin />
+                <div>
+                  <span>Location &amp; Resume</span>
+                  <strong>
+                    {config.social.location} ·{" "}
+                    <a
+                      href={config.developer.resumeUrl}
+                      download="Samir-Raja-Resume.pdf"
+                    >
+                      <FiDownload style={{ verticalAlign: "middle" }} /> PDF
+                    </a>
+                  </strong>
+                </div>
               </div>
             </div>
           </div>
-        </div>
-        {/* ======================================================== */}
 
+          <div className="about-domains-list">
+            {config.coreDomains.map((domain) => (
+              <div key={domain.code} className="domain-row">
+                <span className="domain-row__num">{domain.code}</span>
+                <div className="domain-row__body">
+                  <h3>{domain.title}</h3>
+                  <p>{domain.detail}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
-    </div>
+    </section>
   );
 };
 
