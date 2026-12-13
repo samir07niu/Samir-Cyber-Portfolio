@@ -114,7 +114,7 @@ const Hero = ({ onOpenTerminal }: HeroProps) => {
             <div className="hero-portrait-frame">
               <img
                 src="/images/samir.jpg"
-                alt={config.developer.fullName}
+                alt={`${config.developer.fullName} (${config.developer.alias}) — ${config.developer.title}`}
                 className="hero-portrait-img"
               />
               <div className="hero-portrait-caption">

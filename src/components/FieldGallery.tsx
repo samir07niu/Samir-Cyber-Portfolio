@@ -129,7 +129,10 @@ const FieldGallery = ({ openTarget }: FieldGalleryProps) => {
                       aria-label={`Inspect ${item.title}`}
                     >
                       <div className="field-reel-card__img">
-                        <img src={item.image} alt={item.title} />
+                        <img
+                          src={item.image}
+                          alt={`Samir Raja — ${item.title} (${item.location})`}
+                        />
                         <span className="field-reel-card__domain">
                           {item.domain}
                         </span>
@@ -150,7 +153,10 @@ const FieldGallery = ({ openTarget }: FieldGalleryProps) => {
           {config.fieldEngagements.map((item) => (
             <article key={item.id} className="field-card-dark">
               <div className="field-card__media">
-                <img src={item.image} alt={item.title} />
+                <img
+                  src={item.image}
+                  alt={`Samir Raja — ${item.title} (${item.authority}, ${item.location})`}
+                />
                 <div className="field-card__top-bar">
                   <span className="crimson-pill">{item.badge}</span>
                   <button
@@ -269,7 +275,10 @@ const FieldGallery = ({ openTarget }: FieldGalleryProps) => {
                 <FiChevronLeft />
               </button>
 
-              <img src={selectedPhoto.image} alt={selectedPhoto.title} />
+              <img
+                src={selectedPhoto.image}
+                alt={`Samir Raja — ${selectedPhoto.title} (${selectedPhoto.authority})`}
+              />
 
               <button
                 type="button"
