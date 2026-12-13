@@ -53,7 +53,7 @@ const FlagshipSpotlight = () => {
               </a>
               <a href="#operations" className="btn btn--dark-outline">
                 <FiLayers />
-                <span>Explore O.D.I.N., KAVACH X &amp; More</span>
+                <span>Explore Net-Admin, Payload-Recon &amp; More</span>
               </a>
             </div>
           </div>

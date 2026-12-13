@@ -120,7 +120,7 @@ export const config = {
     education: "BCA (Cyber Security) — Noida International University (Jul 2025 – May 2028)",
     coursework:
       "C, Python, Data Structures & Algorithms, DBMS, Operating Systems, Computer Networks",
-    resumeUrl: "/Samir-Raja-Resume.pdf",
+    resumeUrl: "/Samir-Raja-Resume.pdf?v=2",
     pantherUrl: "https://shafiyabad-portal.vercel.app/",
   },
   social: {
@@ -775,22 +775,6 @@ During my on-site cybersecurity internship with Uttar Pradesh Police (APCSIP-202
     {
       id: 1,
       number: "01",
-      title: "O.D.I.N. — Offensive Digital Intelligence Network",
-      category: "Network Forensics",
-      technologies: "Python, Scapy, Wireshark, WebRTC, VoIP Packet Analysis",
-      image: "/images/project-4.webp",
-      summary:
-        "Tactical Forensic Suite recognized under UP Police APCSIP-2026: custom packet analysis utility to sniff, dissect, and map WebRTC/VoIP relay paths for forensic triage.",
-      highlights: [
-        "Captures and dissects live WebRTC/STUN/TURN signaling and media traffic",
-        "Maps VoIP relay paths and peer IP exposure for forensic investigation",
-        "Directly supports published Medium research on VoIP privacy & WebRTC forensics",
-      ],
-      repoUrl: "https://github.com/samir07niu",
-    },
-    {
-      id: 2,
-      number: "02",
       title: "NetWatch OSINT Suite",
       category: "OSINT & Digital Forensics",
       technologies: "Python, OSINT, Digital Forensics, Metadata Extraction",
@@ -805,34 +789,50 @@ During my on-site cybersecurity internship with Uttar Pradesh Police (APCSIP-202
       repoUrl: "https://github.com/samir07niu",
     },
     {
+      id: 2,
+      number: "02",
+      title: "Net-Admin v1.2",
+      category: "System Security & Diagnostics",
+      technologies: "Python, Socket Programming, Reverse TCP, UDP Beacon, Diagnostics",
+      image: "/images/project-4.webp",
+      summary:
+        "Lightweight Python enterprise remote control and diagnostic system engineered (NIU) to manage 50+ concurrent LAN sessions from one dashboard.",
+      highlights: [
+        "Reverse TCP architecture initiating sessions from the Admin Server for firewall compatibility",
+        "Zero-touch UDP beacon for dynamic client node auto-discovery without manual IP entry",
+        "Multi-threaded enterprise dashboard managing 50+ concurrent LAN endpoints seamlessly",
+      ],
+      repoUrl: "https://github.com/samir07niu",
+    },
+    {
       id: 3,
       number: "03",
-      title: "KAVACH X (Autonomous Emergency Response & Forensics)",
-      category: "Edge-AI & Forensics",
-      technologies: "Kotlin, FastAPI, Python, Edge-AI, ANPR Surveillance",
-      image: "/images/project-3.webp",
+      title: "Payload-Recon",
+      category: "Vulnerability Scanner",
+      technologies: "Python, Requests, Reconnaissance, OSINT, CVE Analysis",
+      image: "/images/project-5.webp",
       summary:
-        "1st Prize (Best Innovation) at Code Odyssey Hackathon 2026: Edge-AI ANPR surveillance system and incident forensics platform using Kotlin edge nodes and a FastAPI backend.",
+        "Automated security analysis and reconnaissance suite combining stealthy port scanning, OSINT correlation, breach checks, and real-time CVE threat reporting.",
       highlights: [
-        "Won 1st Place (Best Innovation) in AI & Automation track at Code Odyssey Hackathon 2026",
-        "Combines Kotlin-based edge nodes for ANPR surveillance with a FastAPI forensic backend",
-        "Designed for autonomous emergency response and incident evidence logging",
+        "Automates target reconnaissance, endpoint probing, and vulnerability discovery",
+        "Integrates port scanning, OSINT enrichment, and data breach / leak checks",
+        "Structured real-time threat reporting with CVE vulnerability lookup",
       ],
       repoUrl: "https://github.com/samir07niu",
     },
     {
       id: 4,
       number: "04",
-      title: "Net-Admin v1.2 (Patent Pending)",
-      category: "System Security & Diagnostics",
-      technologies: "Python, Socket Programming, Remote Administration, Diagnostics",
-      image: "/images/project-5.webp",
+      title: "Project Ghost-Calc",
+      category: "Stealth Application",
+      technologies: "Python, Cryptography, Stealth Communication",
+      image: "/images/project-3.webp",
       summary:
-        "Patent-pending lightweight Python-based enterprise remote administration and live system diagnostic tool.",
+        "Stealth application disguised behind a functional calculator interface, concealing an encrypted link for covert peer-to-peer communication.",
       highlights: [
-        "Patent-pending lightweight remote administration architecture in Python",
-        "Real-time system telemetry and live endpoint diagnostics",
-        "Built for low-overhead enterprise and lab network visibility",
+        "Disguises covert operational messaging inside a standard calculator front-end",
+        "Establishes encrypted links for private, low-footprint communication",
+        "Designed in Python for operational privacy and stealth security research",
       ],
       repoUrl: "https://github.com/samir07niu",
     },
@@ -1021,7 +1021,7 @@ def hash_evidence(file_path: str) -> str:
       description:
         "Python, C, SQL, FastAPI, Kotlin Edge Nodes, and AWS Cloud Workshops",
       details:
-        "Developing custom forensic utilities, patent-pending remote admin diagnostics, APK mobile research tools, edge-AI FastAPI platforms, and leading AWS campus enablement.",
+        "Developing custom forensic utilities, enterprise remote admin diagnostics, APK mobile research tools, edge-AI FastAPI platforms, and leading AWS campus enablement.",
       tools: [
         "Python",
         "C",
@@ -1038,7 +1038,7 @@ def hash_evidence(file_path: str) -> str:
       name: "Python",
       category: "Security & Automation",
       icon: "/images/python.webp",
-      note: "NetWatch, O.D.I.N., Net-Admin & FastAPI",
+      note: "NetWatch, Net-Admin, Payload-Recon & Ghost-Calc",
     },
     {
       name: "Wireshark",

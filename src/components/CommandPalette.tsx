@@ -104,9 +104,9 @@ const CommandPalette = ({
         id: "sec-projects",
         group: "Sections",
         title: "Projects & Engineering",
-        subtitle: "O.D.I.N., NetWatch, KAVACH X, Net-Admin, Panther.OS",
+        subtitle: "NetWatch, Net-Admin v1.2, Payload-Recon, Ghost-Calc, Panther.OS",
         href: "#operations",
-        keywords: "projects odin kavach net-admin panther os",
+        keywords: "projects netwatch net-admin payload recon ghost-calc panther os",
       },
       {
         id: "sec-certs",
@@ -343,7 +343,7 @@ const CommandPalette = ({
             type="text"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search UP Police, OPSWAT, Navy, O.D.I.N., AWS, Resume..."
+            placeholder="Search UP Police, OPSWAT, NetWatch, Payload-Recon, Net-Admin, Resume..."
             aria-label="Search portfolio sections, certificates, and projects"
           />
           <button

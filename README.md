@@ -7,7 +7,7 @@ Official portfolio of **Samir Raja** (`cyber07`) — BCA (Cyber Security) studen
 - **Executive Light & Dark Contrast Design** with Crimson Red accents, responsive layout, and zero blocking loaders.
 - **Defense & Law Enforcement Field Gallery** showcasing documented engagements (Defence Cyber Agency, Indian Army, Uttar Pradesh Police, UPSIFS TechSangam 2026, FutureCrime Summit 2026) alongside OPSEC-compliant redacted acknowledgments.
 - **Value-Ranked Credentials (`17` Verified Documents)** with inline PDF/image preview modal and online verification links (`OPSWAT Academy`, `Red Team Leaders`, `Credly`).
-- **Flagship Tooling & Publications:** `NetWatch OSINT Suite`, `O.D.I.N.`, `KAVACH X`, `Net-Admin v1.2 (Patent Pending)`, and Medium VoIP/WebRTC research.
+- **Flagship Tooling & Publications:** `NetWatch OSINT Suite`, `Net-Admin v1.2`, `Payload-Recon`, `Project Ghost-Calc`, `Shafiyabad Portal (Panther.OS)`, and Medium VoIP/WebRTC research.
 - **Standards & Resume:** Integrated downloadable Resume PDF (`/Samir-Raja-Resume.pdf`) and RFC 9116 `/.well-known/security.txt`.
 
 ## Tech Stack

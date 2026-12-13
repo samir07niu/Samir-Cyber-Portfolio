@@ -25,7 +25,7 @@ const Hero = ({ onOpenTerminal }: HeroProps) => {
     `${config.developer.fullName} (${config.developer.alias}) — ${config.developer.title}`,
     `Education: ${config.developer.education} | Location: ${config.social.location}`,
     `Track Record: UP Police (APCSIP-2026) SP (IPS) Letter of Appreciation · Published VoIP/WebRTC Forensics Researcher (Medium, July 2026) · 2x 1st Prize (Code Odyssey 2026 & Science Day 2026)`,
-    `Tools: O.D.I.N., NetWatch OSINT Suite, KAVACH X, Net-Admin v1.2 (Patent Pending)`,
+    `Tools: NetWatch OSINT Suite, Net-Admin v1.2, Payload-Recon, Ghost-Calc, Panther.OS`,
     `Top Credentials: OPSWAT ICIP, AWS Student Builder Leader, MyGov MeitY Cyber Hygiene, NASA Citizen Science`,
     `Contact: ${config.contact.email} | GitHub: ${config.contact.github} | LinkedIn: ${config.contact.linkedin}`,
   ].join("\n");

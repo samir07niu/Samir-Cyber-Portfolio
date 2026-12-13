@@ -12,10 +12,10 @@ import "./styles/Projects.css";
 
 const FILTERS = [
   "All",
-  "Network Forensics",
   "OSINT & Digital Forensics",
-  "Edge-AI & Forensics",
   "System Security & Diagnostics",
+  "Vulnerability Scanner",
+  "Stealth Application",
   "Web Platform & Portal",
 ];
 

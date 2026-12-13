@@ -15,7 +15,7 @@ interface VerifyTerminalProps {
 }
 
 const RESUME_SHA256 =
-  "e0a4bdbad7661049107985c7c3e3e604891e19a40696ba4f0065c6ed48febeb4";
+  "cc3649cfdc01de953bc5538f70f9419c38153799cb863cc11bdce20b470f518f";
 
 const QUICK_COMMANDS = [
   "whoami",
@@ -39,7 +39,7 @@ function evaluateCommand(raw: string): string[] {
       "  creds --top        Highest-value verified credentials",
       "  awards             National & law enforcement honors",
       "  recs               Verified LinkedIn recommendations (3)",
-      "  projects           Security tools & patent-pending engineering",
+      "  projects           Security tools & engineering portfolio",
       "  sha256sum resume   SHA-256 digest of Samir-Raja-Resume.pdf",
       "  security           RFC 9116 security.txt & PGP policy",
       "  contact            Direct email, GitHub & LinkedIn",
