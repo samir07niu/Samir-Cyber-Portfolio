@@ -1,16 +1,35 @@
-# My Portfolio Wesbite - Overview 🚀
+# Samir Raja — Cyber Security & Digital Forensics Portfolio
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+Official portfolio of **Samir Raja** (`cyber07`) — BCA (Cyber Security) student at Noida International University, Cyber Security / Cyber Crime Analyst, Published VoIP/WebRTC Network Forensics Researcher, and former Uttar Pradesh Police (APCSIP-2026) Cybersecurity Intern.
 
-## Instructions 🛠️
+## Highlights
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+- **Executive Light & Dark Contrast Design** with Crimson Red accents, responsive layout, and zero blocking loaders.
+- **Defense & Law Enforcement Field Gallery** showcasing documented engagements (Defence Cyber Agency, Indian Army, Uttar Pradesh Police, UPSIFS TechSangam 2026, FutureCrime Summit 2026) alongside OPSEC-compliant redacted acknowledgments.
+- **Value-Ranked Credentials (`17` Verified Documents)** with inline PDF/image preview modal and online verification links (`OPSWAT Academy`, `Red Team Leaders`, `Credly`).
+- **Flagship Tooling & Publications:** `NetWatch OSINT Suite`, `O.D.I.N.`, `KAVACH X`, `Net-Admin v1.2 (Patent Pending)`, and Medium VoIP/WebRTC research.
+- **Standards & Resume:** Integrated downloadable Resume PDF (`/Samir-Raja-Resume.pdf`) and RFC 9116 `/.well-known/security.txt`.
 
-**Techstack** - Python, C, Nmap, SOC Analyst, Ethical Hacker, Red Team,  JavaScript
+## Tech Stack
 
-![Protfolio-Preview](https://github.com/user-attachments/assets/3c4557e7-6392-4928-b8a9-7b2476ef4edd)
+- React 18 + TypeScript
+- Vite 5
+- `react-icons` + CSS custom properties
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build & Lint
+
+```bash
+npm run lint
+npm run build
+```
 
 ## License
 
-This project is open source and available under the [MIT License](LICENSE).
+Available under the [MIT License](LICENSE).

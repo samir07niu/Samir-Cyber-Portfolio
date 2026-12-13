@@ -1,136 +1,166 @@
-import { useEffect, useRef } from "react";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import HoverLinks from "./HoverLinks";
-import { gsap } from "gsap";
-import Lenis from "lenis";
+import { useEffect, useState } from "react";
+import { FaGithub } from "react-icons/fa6";
+import { FiDownload, FiMenu, FiSearch, FiShield, FiX } from "react-icons/fi";
+import { config } from "../config";
 import "./styles/Navbar.css";
 
-gsap.registerPlugin(ScrollTrigger);
-export let lenis: Lenis | null = null;
+const navItems = [
+  { label: "About", href: "#about", id: "about" },
+  { label: "NetWatch", href: "#flagship", id: "flagship" },
+  { label: "Skills", href: "#capabilities", id: "capabilities" },
+  { label: "Field Work", href: "#field-gallery", id: "field-gallery" },
+  { label: "Experience", href: "#experience", id: "experience" },
+  { label: "Projects", href: "#operations", id: "operations" },
+  { label: "Certificates", href: "#certificates", id: "certificates" },
+];
 
-const Navbar = () => {
-  const navRef = useRef<HTMLDivElement>(null);
+interface NavbarProps {
+  activeSection: string;
+  onOpenSearch: () => void;
+}
+
+const Navbar = ({ activeSection, onOpenSearch }: NavbarProps) => {
+  const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      orientation: "vertical",
-      gestureOrientation: "vertical",
-      smoothWheel: true,
-      wheelMultiplier: 1.2,
-      touchMultiplier: 2,
-      infinite: false,
-    });
-
-    lenis.stop();
-
-    function raf(time: number) {
-      lenis?.raf(time);
-      requestAnimationFrame(raf);
-    }
-    requestAnimationFrame(raf);
-
-    let links = document.querySelectorAll(".nav-links-slim a");
-    links.forEach((elem) => {
-      let element = elem as HTMLAnchorElement;
-      element.addEventListener("click", (e) => {
-        if (window.innerWidth > 1024) {
-          e.preventDefault();
-          let section = element.getAttribute("data-href");
-          if (section && lenis) {
-            const target = document.querySelector(section) as HTMLElement;
-            if (target) {
-              lenis.scrollTo(target, { offset: 0, duration: 1.5 });
-            }
-          }
-        }
-      });
-    });
-
-    ScrollTrigger.create({
-      start: "top -20",
-      onEnter: () => {
-        gsap.to(navRef.current, { 
-          backgroundColor: "rgba(0, 0, 0, 0.7)", 
-          padding: "10px 0", 
-          borderBottom: "1px solid rgba(255, 255, 255, 0.05)",
-          duration: 0.4 
-        });
-      },
-      onLeaveBack: () => {
-        gsap.to(navRef.current, { 
-          backgroundColor: "transparent", 
-          padding: "20px 0", 
-          borderBottom: "1px solid transparent",
-          duration: 0.4 
-        });
-      },
-    });
-
-    window.addEventListener("resize", () => lenis?.resize());
-    return () => lenis?.destroy();
+    const onScroll = () => {
+      setScrolled(window.scrollY > 24);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const handleLinkClick = () => {
+    setMenuOpen(false);
+  };
+
   return (
-    <>
-      <nav className="header-slim" ref={navRef}>
-        <div className="nav-container-slim">
-          <a href="/#" className="nav-logo-slim" data-cursor="disable">
+    <header className={`exec-nav ${scrolled ? "exec-nav--scrolled" : ""}`}>
+      <div className="container exec-nav__inner">
+        <a href="#hero" className="exec-nav__brand">
+          <span className="exec-nav__mark">
+            <FiShield />
+          </span>
+          <span className="exec-nav__name">
             SAMIR RAJA<span className="dot">.</span>
+          </span>
+        </a>
+
+        <nav className="exec-nav__links" aria-label="Primary navigation">
+          {navItems.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className={`exec-nav__link ${
+                activeSection === item.id ? "exec-nav__link--active" : ""
+              }`}
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+
+        <div className="exec-nav__actions">
+          <button
+            type="button"
+            className="nav-search-btn"
+            onClick={onOpenSearch}
+            aria-label="Quick search portfolio (Ctrl+K)"
+            title="Quick search (Ctrl+K)"
+          >
+            <FiSearch />
+            <span>Search</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+
+          <a
+            href={config.contact.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-action nav-action--ghost"
+          >
+            <FaGithub />
+            <span>GitHub</span>
           </a>
 
-          <ul className="nav-links-slim">
-            <li>
-              <a data-href="#about" href="#about">
-                <HoverLinks text="ABOUT" />
-              </a>
-            </li>
-            <li>
-              <a data-href="#work" href="#work">
-                <HoverLinks text="WORK" />
-              </a>
-            </li>
-            <li>
-              <a data-href="#contact" href="#contact">
-                <HoverLinks text="CONTACT" />
-              </a>
-            </li>
-          </ul>
+          <a
+            href={config.developer.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-action nav-action--crimson"
+          >
+            <FiDownload />
+            <span>Resume</span>
+          </a>
 
-          {/* Right Side Actions Container */}
-          <div className="nav-actions-right">
-            
-            {/* Direct Panther OS / Smart Village Button */}
-            <a 
-              href="https://shafiyabad-portal.vercel.app/" 
-              target="_blank" 
-              rel="noreferrer" 
-              className="nav-system-btn"
-              data-cursor="disable"
-            >
-              <span className="sys-dot"></span> PANTHER.OS
-            </a>
-
-            {/* WhatsApp Button */}
-            <a 
-              href="https://wa.me/19415048891?text=Hi%20Samir,%20I%20saw%20your%20portfolio%20and%20wanted%20to%20connect!" 
-              target="_blank" 
-              rel="noreferrer" 
-              className="nav-whatsapp-btn"
-              data-cursor="disable"
-            >
-              WHATSAPP
-            </a>
-          </div>
-          
+          <button
+            type="button"
+            className="exec-nav__toggle"
+            onClick={() => setMenuOpen((prev) => !prev)}
+            aria-label={menuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={menuOpen}
+          >
+            {menuOpen ? <FiX /> : <FiMenu />}
+          </button>
         </div>
-      </nav>
+      </div>
 
-      <div className="landing-circle1"></div>
-      <div className="landing-circle2"></div>
-      <div className="nav-fade"></div>
-    </>
+      {menuOpen && (
+        <div className="exec-nav__mobile">
+          <div className="container exec-nav__mobile-inner">
+            <button
+              type="button"
+              className="exec-nav__mobile-search"
+              onClick={() => {
+                setMenuOpen(false);
+                onOpenSearch();
+              }}
+            >
+              <FiSearch />
+              <span>Quick Search (Certificates, Field Work, Projects...)</span>
+            </button>
+
+            {navItems.map((item) => (
+              <a
+                key={item.href}
+                href={item.href}
+                className={`exec-nav__mobile-link ${
+                  activeSection === item.id
+                    ? "exec-nav__mobile-link--active"
+                    : ""
+                }`}
+                onClick={handleLinkClick}
+              >
+                {item.label}
+              </a>
+            ))}
+            <div className="exec-nav__mobile-ctas">
+              <a
+                href={config.contact.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nav-action nav-action--ghost"
+                onClick={handleLinkClick}
+              >
+                <FaGithub />
+                <span>GitHub</span>
+              </a>
+              <a
+                href={config.developer.resumeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="nav-action nav-action--crimson"
+                onClick={handleLinkClick}
+              >
+                <FiDownload />
+                <span>Resume PDF</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
+    </header>
   );
 };
 
